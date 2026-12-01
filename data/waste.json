@@ -1,5 +1,26 @@
 [
  {
+  "id": "e8fc56d4329b68dd",
+  "content_key": "66f6d231a72ddcea",
+  "source_id": "wasteru_board",
+  "source_name": "Биржа отходов Отходы.Ру",
+  "title": "продам казеиновый клей",
+  "published": "2026-12-01",
+  "url": "https://www.waste.ru/modules/adslight/viewads.php?lid=21542",
+  "collected_at": "2026-12-02T00:05:47+03:00",
+  "offer_type": "продам",
+  "category": "Макулатура",
+  "fkko": null,
+  "hazard_classes": [],
+  "volume": 1.0,
+  "volume_unit": "т",
+  "price": 100.0,
+  "currency": "RUB",
+  "region_code": "66",
+  "region": "Свердловская область",
+  "organization": null
+ },
+ {
   "id": "e5a94221821885df",
   "content_key": "ecaef8c588273c93",
   "source_id": "wasteru_board",
