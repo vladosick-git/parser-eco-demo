@@ -1,5 +1,26 @@
 [
  {
+  "id": "61e47af1287a26e4",
+  "content_key": "bee7cf7beae955b6",
+  "source_id": "wasteru_board",
+  "source_name": "Биржа отходов Отходы.Ру",
+  "title": "Как утилизировать лак",
+  "published": "2026-12-04",
+  "url": "https://www.waste.ru/modules/adslight/viewads.php?lid=21543",
+  "collected_at": "2026-12-05T14:58:25+03:00",
+  "offer_type": "куплю",
+  "category": "Металл",
+  "fkko": null,
+  "hazard_classes": [],
+  "volume": null,
+  "volume_unit": null,
+  "price": null,
+  "currency": null,
+  "region_code": null,
+  "region": null,
+  "organization": null
+ },
+ {
   "id": "e8fc56d4329b68dd",
   "content_key": "66f6d231a72ddcea",
   "source_id": "wasteru_board",
