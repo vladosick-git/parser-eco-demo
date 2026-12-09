@@ -1,5 +1,26 @@
 [
  {
+  "id": "8641e00d505be968",
+  "content_key": "08c36af8dba272e2",
+  "source_id": "wasteru_board",
+  "source_name": "Биржа отходов Отходы.Ру",
+  "title": "купим растворители/ нефтепродукты",
+  "published": "2026-12-09",
+  "url": "https://www.waste.ru/modules/adslight/viewads.php?lid=21550",
+  "collected_at": "2026-12-09T19:45:58+03:00",
+  "offer_type": "куплю",
+  "category": "Нефтепродукты",
+  "fkko": null,
+  "hazard_classes": [],
+  "volume": null,
+  "volume_unit": null,
+  "price": 100.0,
+  "currency": "RUB",
+  "region_code": "66",
+  "region": "Свердловская область",
+  "organization": null
+ },
+ {
   "id": "b97adf1c78b952ef",
   "content_key": "297fb68ccfd8fb08",
   "source_id": "wasteru_board",
