@@ -1,5 +1,26 @@
 [
  {
+  "id": "b3985ca2a97d3bbb",
+  "content_key": "360cc4bbce84dfbc",
+  "source_id": "wasteru_board",
+  "source_name": "Биржа отходов Отходы.Ру",
+  "title": "Скупка краски стройматериала в томске",
+  "published": "2026-12-11",
+  "url": "https://www.waste.ru/modules/adslight/viewads.php?lid=21551",
+  "collected_at": "2026-12-11T22:35:37+03:00",
+  "offer_type": "куплю",
+  "category": "Металл",
+  "fkko": null,
+  "hazard_classes": [],
+  "volume": null,
+  "volume_unit": null,
+  "price": null,
+  "currency": null,
+  "region_code": "07",
+  "region": "Кабардино-Балкарская Республика",
+  "organization": null
+ },
+ {
   "id": "8641e00d505be968",
   "content_key": "08c36af8dba272e2",
   "source_id": "wasteru_board",
