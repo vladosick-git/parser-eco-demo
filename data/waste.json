@@ -1,5 +1,26 @@
 [
  {
+  "id": "f4f8e1e4bf808459",
+  "content_key": "5d3f1e03c0cf9a9b",
+  "source_id": "wasteru_board",
+  "source_name": "Биржа отходов Отходы.Ру",
+  "title": "Покупаем отработанный ортоксилол",
+  "published": "2026-12-12",
+  "url": "https://www.waste.ru/modules/adslight/viewads.php?lid=21552",
+  "collected_at": "2026-12-12T21:15:50+03:00",
+  "offer_type": "куплю",
+  "category": "Прочее",
+  "fkko": null,
+  "hazard_classes": [],
+  "volume": null,
+  "volume_unit": null,
+  "price": null,
+  "currency": null,
+  "region_code": "50",
+  "region": "Московская область",
+  "organization": null
+ },
+ {
   "id": "b3985ca2a97d3bbb",
   "content_key": "360cc4bbce84dfbc",
   "source_id": "wasteru_board",
