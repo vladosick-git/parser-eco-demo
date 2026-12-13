@@ -1,5 +1,26 @@
 [
  {
+  "id": "bb46b4779b2f5fa2",
+  "content_key": "063ec43e2b20e6e4",
+  "source_id": "wasteru_board",
+  "source_name": "Биржа отходов Отходы.Ру",
+  "title": "Скупка отработки растворителя",
+  "published": "2026-12-13",
+  "url": "https://www.waste.ru/modules/adslight/viewads.php?lid=21553",
+  "collected_at": "2026-12-13T20:44:32+03:00",
+  "offer_type": "куплю",
+  "category": "Нефтепродукты",
+  "fkko": null,
+  "hazard_classes": [],
+  "volume": null,
+  "volume_unit": null,
+  "price": 1.0,
+  "currency": "RUB",
+  "region_code": "77",
+  "region": "Москва",
+  "organization": null
+ },
+ {
   "id": "f4f8e1e4bf808459",
   "content_key": "5d3f1e03c0cf9a9b",
   "source_id": "wasteru_board",
