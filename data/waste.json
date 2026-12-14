@@ -1,5 +1,26 @@
 [
  {
+  "id": "ba797d08e9a72fd0",
+  "content_key": "289347338e69c500",
+  "source_id": "wasteru_board",
+  "source_name": "Биржа отходов Отходы.Ру",
+  "title": "Продам эмаль",
+  "published": "2026-12-14",
+  "url": "https://www.waste.ru/modules/adslight/viewads.php?lid=21554",
+  "collected_at": "2026-12-14T22:17:36+03:00",
+  "offer_type": "куплю",
+  "category": "Металл",
+  "fkko": null,
+  "hazard_classes": [],
+  "volume": null,
+  "volume_unit": null,
+  "price": null,
+  "currency": null,
+  "region_code": "18",
+  "region": "Удмуртская Республика",
+  "organization": null
+ },
+ {
   "id": "bb46b4779b2f5fa2",
   "content_key": "063ec43e2b20e6e4",
   "source_id": "wasteru_board",
