@@ -1,5 +1,26 @@
 [
  {
+  "id": "c4c96ffcbf2464c7",
+  "content_key": "d8f6d9c97f1b4898",
+  "source_id": "wasteru_board",
+  "source_name": "Биржа отходов Отходы.Ру",
+  "title": "Приемка отработанного растворителя",
+  "published": "2026-12-16",
+  "url": "https://www.waste.ru/modules/adslight/viewads.php?lid=21555",
+  "collected_at": "2026-12-16T17:24:31+03:00",
+  "offer_type": "куплю",
+  "category": "Прочее",
+  "fkko": null,
+  "hazard_classes": [],
+  "volume": null,
+  "volume_unit": null,
+  "price": 100.0,
+  "currency": "RUB",
+  "region_code": "66",
+  "region": "Свердловская область",
+  "organization": null
+ },
+ {
   "id": "ba797d08e9a72fd0",
   "content_key": "289347338e69c500",
   "source_id": "wasteru_board",
