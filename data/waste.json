@@ -1,5 +1,26 @@
 [
  {
+  "id": "6b94d3a347522a03",
+  "content_key": "f3632298bb9f7d98",
+  "source_id": "wasteru_board",
+  "source_name": "Биржа отходов Отходы.Ру",
+  "title": "Продам краску неликвид",
+  "published": "2026-12-18",
+  "url": "https://www.waste.ru/modules/adslight/viewads.php?lid=21556",
+  "collected_at": "2026-12-18T12:37:38+03:00",
+  "offer_type": "куплю",
+  "category": "Металл",
+  "fkko": null,
+  "hazard_classes": [],
+  "volume": null,
+  "volume_unit": null,
+  "price": null,
+  "currency": null,
+  "region_code": "09",
+  "region": "Карачаево-Черкесская Республика",
+  "organization": null
+ },
+ {
   "id": "c4c96ffcbf2464c7",
   "content_key": "d8f6d9c97f1b4898",
   "source_id": "wasteru_board",
