@@ -1,5 +1,26 @@
 [
  {
+  "id": "d239790ef51b5727",
+  "content_key": "5d86eb5c8de08105",
+  "source_id": "wasteru_board",
+  "source_name": "Биржа отходов Отходы.Ру",
+  "title": "Продам просроченные краски",
+  "published": "2026-12-21",
+  "url": "https://www.waste.ru/modules/adslight/viewads.php?lid=21557",
+  "collected_at": "2026-12-21T13:36:03+03:00",
+  "offer_type": "куплю",
+  "category": "Металл",
+  "fkko": null,
+  "hazard_classes": [],
+  "volume": null,
+  "volume_unit": null,
+  "price": null,
+  "currency": null,
+  "region_code": "50",
+  "region": "Московская область",
+  "organization": null
+ },
+ {
   "id": "6b94d3a347522a03",
   "content_key": "f3632298bb9f7d98",
   "source_id": "wasteru_board",
